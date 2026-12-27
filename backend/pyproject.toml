@@ -1,0 +1,31 @@
+[project]
+name = "ai-resume-matcher-backend"
+version = "1.0.0"
+description = "AI-Powered Resume Matcher FastAPI backend with PostgreSQL, verified auth, PDF/DOCX parsing, and 75% threshold matching."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "sqlalchemy>=2.0.36",
+    "pg8000>=1.31.2",
+    "pydantic>=2.10.0",
+    "python-dotenv>=1.0.1",
+    "python-multipart>=0.0.17",
+    "PyJWT>=2.10.0",
+    "pypdf>=5.1.0",
+    "python-docx>=1.1.2",
+    "httpx>=0.28.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
